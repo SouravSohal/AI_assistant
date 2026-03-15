@@ -1,0 +1,41 @@
+# Environments
+venv/
+env/
+.env
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Temporary Local Audio Files
+temp_recording.wav
+*.wav
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Piper Voice Models (large binary files)
+voices/*.onnx
+voices/*.json
+!voices/voices.json
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# LangGraph Checkpoint Data (if configured to write to disk instead of MemorySaver)
+.langgraph_checkpoints/
+*.sqlite3
+
+# Unix Socket
+*.sock
