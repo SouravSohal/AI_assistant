@@ -1,4 +1,4 @@
-# 🤖 Local Agentic Voice Assistant (LAVA)
+#  Local Agentic Voice Assistant (LAVA)
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 ![Platform: Linux (Wayland/X11)](https://img.shields.io/badge/Platform-Fedora_Linux-blue)
@@ -11,7 +11,7 @@ Unlike standard conversational chatbots, this AI is an **Agent**—it possesses 
 
 ---
 
-## 🏗️ High-Level System Architecture
+##  High-Level System Architecture
 
 The architecture relies on a highly decoupled, event-driven pipeline optimized for Linux (Wayland).
 
@@ -53,7 +53,7 @@ flowchart TD
 
 ---
 
-## 📊 Data Flow Diagrams (DFD)
+##  Data Flow Diagrams (DFD)
 
 ### Level 0 DFD: Context Diagram
 ```mermaid
@@ -87,7 +87,7 @@ graph TD
 
 ---
 
-## 📂 Project Structure & Directory Tree
+##  Project Structure & Directory Tree
 
 ```text
 local_assistant/
@@ -119,7 +119,7 @@ local_assistant/
 
 ---
 
-## ✨ Feature Breakdown
+##  Feature Breakdown
 
 ### 1. Zero-Latency Global Activation
 Running background `input()` listeners inside a Wayland graphics architecture is notoriously difficult due to anti-keylogger sandbox security. 
@@ -141,7 +141,7 @@ If the user asks: *"Check my free memory"*.
 
 ---
 
-## 🚀 Setup & Installation Guide
+##  Setup & Installation Guide
 
 ### Prerequisites
 - **OS:** Linux (Tested on Fedora 40+)
@@ -184,7 +184,7 @@ Run the orchestrator silently in the background of a terminal workspace:
 
 ---
 
-## 🔮 Roadmap / Future Tools
+##  Roadmap / Future Tools
 - [ ] **Vision Engine:** Integrate `llama3.2-vision` to capture screenshots and allow the AI to "see" your desktop when debugging code.
 - [ ] **Clipboard Manager:** Read/Write directly to the system clipboard buffer utilizing `wl-clipboard`.
 - [ ] **Calendar Introspection:** Sync with local `.ics` or Thunderbird calendars to automatically schedule and read user events.
